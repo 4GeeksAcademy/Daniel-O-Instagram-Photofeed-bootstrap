@@ -2,119 +2,243 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>bootstrap</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+  <title>Instagram Feed Bootstrap</title>
 </head>
 
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                   
-                </ul>
-                <form class="d-flex" role="search">
-                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"
-                        data-bs-whatever="@mdo">create a new post</button>
-                    <!-- Example single danger button -->
-                    <div class="btn-group">
-                        <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                           <svg xmlns="http://www.w3.org/2000/svg" height="14" width="14" viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M195.1 9.5C198.1-5.3 211.2-16 226.4-16l59.8 0c15.2 0 28.3 10.7 31.3 25.5L332 79.5c14.1 6 27.3 13.7 39.3 22.8l67.8-22.5c14.4-4.8 30.2 1.2 37.8 14.4l29.9 51.8c7.6 13.2 4.9 29.8-6.5 39.9L447 233.3c.9 7.4 1.3 15 1.3 22.7s-.5 15.3-1.3 22.7l53.4 47.5c11.4 10.1 14 26.8 6.5 39.9l-29.9 51.8c-7.6 13.1-23.4 19.2-37.8 14.4l-67.8-22.5c-12.1 9.1-25.3 16.7-39.3 22.8l-14.4 69.9c-3.1 14.9-16.2 25.5-31.3 25.5l-59.8 0c-15.2 0-28.3-10.7-31.3-25.5l-14.4-69.9c-14.1-6-27.2-13.7-39.3-22.8L73.5 432.3c-14.4 4.8-30.2-1.2-37.8-14.4L5.8 366.1c-7.6-13.2-4.9-29.8 6.5-39.9l53.4-47.5c-.9-7.4-1.3-15-1.3-22.7s.5-15.3 1.3-22.7L12.3 185.8c-11.4-10.1-14-26.8-6.5-39.9L35.7 94.1c7.6-13.2 23.4-19.2 37.8-14.4l67.8 22.5c12.1-9.1 25.3-16.7 39.3-22.8L195.1 9.5zM256.3 336a80 80 0 1 0 -.6-160 80 80 0 1 0 .6 160z"/></svg>
-                        </button>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Profile</a></li>
-                            <li><a class="dropdown-item" href="#">Accessibility</a></li>
-                            <li><a class="dropdown-item" href="#">Privacy and data</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Logout</a></li>
-                        </ul>
-                    </div>
-                </form>
-            </div>
-        </div>
-        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-            <div class="modal-dialog">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <form>
-                            <div class="mb-3">
-                                <label for="recipient-name" class="col-form-label">caption:</label>
-                                <input type="text" class="form-control" id="recipient-name">
-                            </div>
-                            <div class="mb-3">
+<body class="bg-light">
 
-                                <svg xmlns="http://www.w3.org/2000/svg" height="20" width="20"
-                                    viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                                    <path
-                                        d="M149.1 64.8L138.7 96 64 96C28.7 96 0 124.7 0 160L0 416c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64l-74.7 0-10.4-31.2C356.4 45.2 338.1 32 317.4 32L194.6 32c-20.7 0-39 13.2-45.5 32.8zM256 192a96 96 0 1 1 0 192 96 96 0 1 1 0-192z" />
-                                </svg> <svg xmlns="http://www.w3.org/2000/svg" height="24" width="18"
-                                    viewBox="0 0 384 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
-                                    <path
-                                        d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z" />
-                                </svg>
-                            </div>
-                        </form>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                        <button type="button" class="btn btn-primary">publish</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
 
-    <ul class="nav nav-tabs justify-content-center"id="myTab"role="Tablist">
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" href="#">
-        <i class="fa-solid fa-border-all"></i>
-    </a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">
-                <i class="fa-solid fa-square"></i>
-</a>
-  </li>
-  
-</ul>
-    <!--row and columns-->>
-    <div class="row">
-        <div class="col-4">I am a column of 4</div>
-        <div class="col-4">
-            <div class="card" style="width: 18rem;">
-                <img src="..." class="card-img-top" alt="..." />
-                <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
-                        card’s content.</p>
-                    <a href="#" class="btn btn-primary">Go somewhere</a>
-                </div>
-            </div>
+      <div class="d-flex gap-2">
+
+        <!-- Modal Trigger -->
+        <button class="btn btn-success" data-bs-toggle="modal"
+          data-bs-target="#createPostModal">
+          Create a new post
+        </button>
+
+        <!-- Dropdown -->
+        <div class="btn-group">
+          <button class="btn btn-secondary dropdown-toggle"
+            data-bs-toggle="dropdown">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Profile</a></li>
+            <li><a class="dropdown-item" href="#">Accessibility</a></li>
+            <li><a class="dropdown-item" href="#">Privacy</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+          </ul>
         </div>
-        <div class="col-4">I am a column of 4</div>
+
+      </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+  </nav>
+
+  <!-- TABS -->
+  <div class="container py-4">
+
+    <ul class="nav nav-tabs justify-content-center">
+      <li class="nav-item">
+        <button class="nav-link active"
+          data-bs-toggle="tab"
+          data-bs-target="#grid">
+          <i class="fa-solid fa-border-all"></i>
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link"
+          data-bs-toggle="tab"
+          data-bs-target="#single">
+          <i class="fa-solid fa-square"></i>
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content pt-4">
+
+      <!-- GRID VIEW (3 per row) -->
+      <div class="tab-pane fade show active" id="grid">
+
+        <div class="row g-3">
+
+          <!-- 9 GRID IMAGES -->
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=1"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=2"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=3"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=4"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=5"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=6"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=7"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=8"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="ratio ratio-1x1">
+              <img src="https://picsum.photos/600?random=9"
+                class="img-fluid object-fit-cover rounded">
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SINGLE FEED VIEW (3 stacked posts) -->
+      <div class="tab-pane fade" id="single">
+
+        <div class="d-flex justify-content-center">
+          <div style="max-width: 600px; width:100%;"
+            class="d-flex flex-column gap-4">
+
+            <!-- POST 1 -->
+            <div class="card">
+              <div class="card-body d-flex justify-content-between">
+                <h5>My Crazy dog Spark!</h5>
+                <small class="text-muted">08/26</small>
+              </div>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/2008-07-28_Dog_at_Frolick_Field.jpg"
+                class="img-fluid">
+              <div class="card-body">
+                <p class="fw-bold mb-1">204 Likes</p>
+                <p class="text-muted mb-0">
+                  This is an example of a very good photo that you can post on instagram
+                </p>
+              </div>
+            </div>
+
+            <!-- POST 2 -->
+            <div class="card">
+              <div class="card-body d-flex justify-content-between">
+                <h5>Beautiful Beach View</h5>
+                <small class="text-muted">07/15</small>
+              </div>
+              <img src="https://picsum.photos/800/500?random=20"
+                class="img-fluid">
+              <div class="card-body">
+                <p class="fw-bold mb-1">26985 Likes</p>
+                <p class="text-muted mb-0">
+                  This is an example of a very good photo that you can post on instagram
+                </p>
+              </div>
+            </div>
+
+            <!-- POST 3 -->
+            <div class="card">
+              <div class="card-body d-flex justify-content-between">
+                <h5>Amazing GOAL by Cristiano!</h5>
+                <small class="text-muted">06/10</small>
+              </div>
+              <img src="https://picsum.photos/800/500?random=30"
+                class="img-fluid">
+              <div class="card-body">
+                <p class="fw-bold mb-1">10432 Likes</p>
+                <p class="text-muted mb-0">
+                  This is an example of a very good photo that you can post on instagram
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL (OUTSIDE NAVBAR) -->
+  <div class="modal fade" id="createPostModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title">Create a new post</h5>
+          <button class="btn-close"
+            data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <textarea class="form-control"
+            placeholder="Write your caption..."></textarea>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary"
+            data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary"
+            data-bs-dismiss="modal">Publish</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
